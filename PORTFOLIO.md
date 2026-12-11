@@ -4,39 +4,47 @@ This page introduces selected software projects associated with Nexora AI's engi
 
 ## Nexora School Platform
 
-**Category:** School management / multi-school SaaS project  
-**Focus:** School administration workflows and role-based access.
+**Category:** Multi-school school-management SaaS  
+**Repository:** [Private GitHub repository](https://github.com/ameerbalabello-dotcom/nexora-school-platform)  
+**Visibility:** Private  
+**Status:** Ongoing development
 
-The project explores a multi-school architecture in which each school has its own users and school-scoped records. Planned and developed areas include student records, attendance, grades, classes, teacher workflows, parent access, reporting, and platform-level administration.
+Nexora School Platform is being developed as a multi-school system with school-scoped records and role-based access for platform owners, principals, teachers, and parents.
+
+**Project areas**
+- School and platform administration.
+- Student, teacher, and class management.
+- Attendance and academic-grade workflows.
+- Parent access and school-scoped records.
+- Authentication, permissions, validation, and audit-oriented administration.
 
 **Engineering themes**
-- Tenant and school data separation.
-- Role-based access for platform owners, principals, teachers, and parents.
-- Authentication and session handling.
-- Validation and audit-oriented administrative workflows.
+- Multi-tenant data separation.
+- Role-based access control.
+- Backend API design and serverless functions.
+- Data integrity and operational safeguards.
 
-**Status:** Ongoing development. The exact implementation state, supported roles, and deployment readiness must be verified against the source repository and current tests before external use.
-
-**Repository:** The public organisation portfolio link is not yet available. It will be added after the project repository is published or transferred to the Nexora AI organisation.
+The repository is private, so its source code is not publicly accessible. The project is not represented as a certified or production-ready school service.
 
 ## CareerFlow Job Application Management System
 
 **Category:** Job application management / academic portfolio project  
-**Stack:** PHP, MariaDB, HTML, CSS, and JavaScript.
+**Stack:** PHP, MariaDB, HTML, CSS, and JavaScript  
+**Repository:** [Private GitHub repository](https://github.com/ameerbalabello-dotcom/careerflow-job-application-system)  
+**Visibility:** Private  
+**Status:** Academic/portfolio project
 
-CareerFlow is a project exploring workflows for job seekers and employers, including account registration and authentication, employer job posting, job discovery, applications, and application-status updates.
+CareerFlow explores job-seeker and employer workflows, including account registration and authentication, employer company profiles, job posting, job discovery, applications, CV uploads, and application-status updates.
 
-**Repository:** [careerflow-job-application-system](https://github.com/ameerbalabello-dotcom/careerflow-job-application-system)
-
-**Status and limitations:** This is an academic/portfolio project, not a claim of a production-ready recruitment service. Review the repository README for setup requirements and current limitations. Before deployment, validate configuration, database migrations, upload handling, authentication hardening, and operational security.
+The project is not presented as a production-ready recruitment service. Review the repository README for setup requirements and current limitations. Before public deployment, validate configuration, database handling, upload security, authentication hardening, and operational safeguards.
 
 ## How we present project work
 
-We aim to distinguish clearly between:
+We distinguish clearly between:
 - **Concept:** an idea or proposed capability.
 - **In development:** implementation work is underway.
 - **Demonstration:** a limited feature or workflow can be shown.
 - **Released:** a version has been published with documented scope.
 - **Production deployment:** a service is operating for real users with appropriate support and controls.
 
-A project will only be described using the status supported by its current evidence.
+A project is described only using the status supported by its current evidence. Private repository links require authorised GitHub access.
